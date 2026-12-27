@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.500
+A car breaks down. A neighbor needs a ride to school.
+
+00:00:05.000 --> 00:00:09.100
+Who sees that message when the volunteer inbox fills up?
+
+00:00:09.700 --> 00:00:14.400
+Relay Desk helps a coordinator sort requests, right in the browser.
+
+00:00:15.000 --> 00:00:20.800
+Here, a small classifier picks up on ride, school, and car. It suggests Transport.
+
+00:00:21.300 --> 00:00:25.700
+We can check the evidence, then confirm the team or change it.
+
+00:00:26.200 --> 00:00:30.800
+This next note just says, I could use a bit of help this week.
+
+00:00:31.200 --> 00:00:35.100
+There’s no clear match, so a person makes the call.
+
+00:00:35.600 --> 00:00:40.400
+Each review teaches the model. Export the handoff before closing the tab.
+
+00:00:41.000 --> 00:00:44.500
+Relay Desk. The last word belongs to the coordinator.

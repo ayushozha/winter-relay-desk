@@ -1,0 +1,17 @@
+{
+  "name": "winter-relay-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sort a volunteer inbox on your own device. See the words behind each suggested team, correct the match, then export the handoff.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/relay-desk/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/relay-desk/router.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py relay-desk"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
